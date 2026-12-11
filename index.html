@@ -6,18 +6,22 @@
   <title>Francesco Improta</title>
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
   <style>
-    /* Nordwand Mono — font files in the "fonts" folder, next to index.html */
-    @font-face { font-family: "Nordwand Mono"; src: url("fonts/NordwandMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: "Nordwand Mono"; src: url("fonts/NordwandMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
-    @font-face { font-family: "Nordwand Mono"; src: url("fonts/NordwandMono-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-    @font-face { font-family: "Nordwand Mono"; src: url("fonts/NordwandMono-SemiBoldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; }
-    @font-face { font-family: "Nordwand Mono"; src: url("fonts/NordwandMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-    @font-face { font-family: "Nordwand Mono"; src: url("fonts/NordwandMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+    /* Nordwand Mono — font files next to index.html */
+    @font-face { font-family: "Nordwand Mono"; src: url("NordwandMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Nordwand Mono"; src: url("NordwandMono-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: "Nordwand Mono"; src: url("NordwandMono-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Nordwand Mono"; src: url("NordwandMono-SemiBoldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap; }
+    @font-face { font-family: "Nordwand Mono"; src: url("NordwandMono-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Nordwand Mono"; src: url("NordwandMono-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 
     body {
       font-family: 'Nordwand Mono', ui-monospace, monospace;
       background-color: #fafafa;
       color: #222;
+    }
+    p a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
     .fade-in {
       animation: fadeIn 1.5s ease-in-out;
@@ -29,7 +33,7 @@
     hr {
       border: none;
       border-top: 1px solid #e5e5e5;
-      margin: 4rem auto;
+      margin: 3rem 0;
       width: 4rem;
     }
 
@@ -49,7 +53,7 @@
     }
   </style>
 </head>
-<body class="flex flex-col justify-center items-center min-h-screen text-center p-6">
+<body class="min-h-screen text-left p-6 md:p-12">
   
   <!-- Profile image -->
   <img src="Profile pic.jpg" alt="Francesco Improta" class="shadow-sm mb-6 fade-in">
@@ -61,15 +65,15 @@
   <p class="text-gray-600 mb-4 fade-in">PhD candidate - Institut Polytechnique de Paris, Télécom Paris</p>
   
   <!-- Description -->
-  <p class="max-w-md text-gray-700 leading-relaxed fade-in">
+  <p class="text-gray-700 leading-relaxed fade-in">
     Currently, I nerd out on Formal Logic for Strategic Reasoning in Multi-Agent Systems and Generative AI under the supervision of <a href="https://vadimmalvone.github.io/" target="_blank" rel="noopener noreferrer">Vadim Malvone</a> and <a href="https://researchportal.ip-paris.fr/fr/persons/jean-leneutre/" target="_blank" rel="noopener noreferrer">Jean Leneutre</a>. Previously, I was doing the same under the supervision of <a href="https://people.na.infn.it/~murano/" target="_blank" rel="noopener noreferrer">Aniello Murano</a>.
   </p>
 
   <hr class="fade-in">
 
   <!-- Academic Work -->
-<section class="max-w-md text-left fade-in">
-  <h2 class="text-xl font-semibold mb-3 text-center">Academic Work</h2>
+<section class="fade-in">
+  <h2 class="text-xl font-semibold mb-3">Academic Work</h2>
   <ul class="space-y-5 text-gray-700 text-sm leading-relaxed">
     <li>
       <a
